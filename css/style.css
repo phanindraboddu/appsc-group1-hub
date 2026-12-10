@@ -361,3 +361,12 @@ footer a{color:#bfdbfe}.footer-links a{margin:0 4px}
 .study-card .quiz-score{position:static;margin-top:12px}
 .topper-note{border-left:5px solid #1e3a8a;background:#f8faff}
 .ap-angle{border-left:5px solid #d97706;background:#fffdf5}
+
+/* Maps, diagrams and Mains model answers */
+.study-fig{margin:16px 0}
+.study-fig img{width:100%;height:auto;border:1px solid #e2e8f0;border-radius:10px;background:#fff}
+.study-fig figcaption{font-size:.9rem;color:#475569;margin-top:6px}
+.mains-model{border-left:4px solid #16a34a}
+.mains-model .model-q{background:#f0fdf4;padding:10px 12px;border-radius:8px}
+.mains-model .model-body p{margin:.6em 0}
+.mains-model .model-body h3{font-size:1rem;margin:1em 0 .3em;color:#166534}
