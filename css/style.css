@@ -370,3 +370,14 @@ footer a{color:#bfdbfe}.footer-links a{margin:0 4px}
 .mains-model .model-q{background:#f0fdf4;padding:10px 12px;border-radius:8px}
 .mains-model .model-body p{margin:.6em 0}
 .mains-model .model-body h3{font-size:1rem;margin:1em 0 .3em;color:#166534}
+
+.ca-item{border-top:1px solid #e2e8f0;padding:12px 0}
+.ca-item:first-of-type{border-top:0}
+.ca-item h3{margin:0 0 4px;font-size:1.05rem}
+.ca-date{font-size:.8rem;font-weight:normal;color:#64748b;margin-left:6px}
+.ca-tag{margin:.35em 0}
+.tag-pre,.tag-mains{display:inline-block;font-size:.72rem;font-weight:bold;padding:2px 7px;border-radius:6px;margin-right:6px}
+.tag-pre{background:#dbeafe;color:#1e3a8a}.tag-mains{background:#dcfce7;color:#166534}
+.ca-links{font-size:.88rem;color:#475569}.ca-links a{margin-left:6px}
+.ca-q{border:1px solid #e2e8f0;border-radius:8px;padding:8px 12px;margin:6px 0;background:#fff}
+.ca-q summary{cursor:pointer;font-weight:600}

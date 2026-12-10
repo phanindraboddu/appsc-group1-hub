@@ -31,6 +31,7 @@ NAV_LINKS = [
     ("index.html#subjects", "Subjects"),
     ("pyqs/index.html", "PYQs"),
     ("practice/index.html", "Practice"),
+    ("current-affairs/index.html", "Current Affairs"),
     ("exam.html", "Exam Info"),
     ("search.html", "Search"),
 ]
