@@ -381,3 +381,6 @@ footer a{color:#bfdbfe}.footer-links a{margin:0 4px}
 .ca-links{font-size:.88rem;color:#475569}.ca-links a{margin-left:6px}
 .ca-q{border:1px solid #e2e8f0;border-radius:8px;padding:8px 12px;margin:6px 0;background:#fff}
 .ca-q summary{cursor:pointer;font-weight:600}
+.value-notes{border-left:4px solid #7c3aed}
+.value-notes h3{font-size:1rem;margin:1em 0 .3em;color:#5b21b6}
+.value-notes .fixes{background:#fff7ed;border:1px solid #fed7aa;border-radius:8px;padding:6px 12px;margin-top:10px}
