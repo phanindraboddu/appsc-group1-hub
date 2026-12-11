@@ -663,3 +663,8 @@ main.cam-page{max-width:1060px}
 .cam-hook{font-size:.9rem!important;color:#334155;background:#f8fafc;border-radius:8px;padding:6px 10px}
 .cam-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 @media(max-width:700px){.cam-controls{top:54px}.cam-row{flex-direction:column;gap:4px}.cam-label{padding-top:0}.cam-months,.cam-cats{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px}.cam-controls .btn{white-space:nowrap}.cam-grid{grid-template-columns:1fr}}
+/* PYQ answers with explanations */
+.pyq-note{font-size:13px;color:#64748b;font-style:italic;margin:.2em 0 .4em}
+.pyq-ans p.pyq-key{background:#ecfdf5;color:#065f46}
+.pyq-ans p.pyq-why{background:#f8fafc;border:1px solid #e2e8f0;color:#334155;line-height:1.6}
+.pyq-flag{display:block;font-size:12px;font-weight:500;color:#64748b;margin-top:2px}
